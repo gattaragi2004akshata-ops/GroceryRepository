@@ -1,0 +1,17 @@
+C:\Users\AKSHATA\source\repos\GroceryTrackerSolution\GroceryTracker.Application\bin\Debug\net10.0\GroceryTracker.Application.deps.json
+C:\Users\AKSHATA\source\repos\GroceryTrackerSolution\GroceryTracker.Application\bin\Debug\net10.0\GroceryTracker.Application.dll
+C:\Users\AKSHATA\source\repos\GroceryTrackerSolution\GroceryTracker.Application\bin\Debug\net10.0\GroceryTracker.Application.pdb
+C:\Users\AKSHATA\source\repos\GroceryTrackerSolution\GroceryTracker.Application\bin\Debug\net10.0\GroceryTracker.Domain.dll
+C:\Users\AKSHATA\source\repos\GroceryTrackerSolution\GroceryTracker.Application\bin\Debug\net10.0\GroceryTracker.Infrastructure.dll
+C:\Users\AKSHATA\source\repos\GroceryTrackerSolution\GroceryTracker.Application\bin\Debug\net10.0\GroceryTracker.Domain.pdb
+C:\Users\AKSHATA\source\repos\GroceryTrackerSolution\GroceryTracker.Application\bin\Debug\net10.0\GroceryTracker.Infrastructure.pdb
+C:\Users\AKSHATA\source\repos\GroceryTrackerSolution\GroceryTracker.Application\obj\Debug\net10.0\GroceryTracker.Application.csproj.AssemblyReference.cache
+C:\Users\AKSHATA\source\repos\GroceryTrackerSolution\GroceryTracker.Application\obj\Debug\net10.0\GroceryTracker.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AKSHATA\source\repos\GroceryTrackerSolution\GroceryTracker.Application\obj\Debug\net10.0\GroceryTracker.Application.AssemblyInfoInputs.cache
+C:\Users\AKSHATA\source\repos\GroceryTrackerSolution\GroceryTracker.Application\obj\Debug\net10.0\GroceryTracker.Application.AssemblyInfo.cs
+C:\Users\AKSHATA\source\repos\GroceryTrackerSolution\GroceryTracker.Application\obj\Debug\net10.0\GroceryTracker.Application.csproj.CoreCompileInputs.cache
+C:\Users\AKSHATA\source\repos\GroceryTrackerSolution\GroceryTracker.Application\obj\Debug\net10.0\GroceryT.B04CDE60.Up2Date
+C:\Users\AKSHATA\source\repos\GroceryTrackerSolution\GroceryTracker.Application\obj\Debug\net10.0\GroceryTracker.Application.dll
+C:\Users\AKSHATA\source\repos\GroceryTrackerSolution\GroceryTracker.Application\obj\Debug\net10.0\refint\GroceryTracker.Application.dll
+C:\Users\AKSHATA\source\repos\GroceryTrackerSolution\GroceryTracker.Application\obj\Debug\net10.0\GroceryTracker.Application.pdb
+C:\Users\AKSHATA\source\repos\GroceryTrackerSolution\GroceryTracker.Application\obj\Debug\net10.0\ref\GroceryTracker.Application.dll

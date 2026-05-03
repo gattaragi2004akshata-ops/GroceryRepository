@@ -1,0 +1,11 @@
+C:\Users\AKSHATA\source\repos\GroceryTrackerSolution\GroceryTracker.Domain\bin\Debug\net10.0\GroceryTracker.Domain.deps.json
+C:\Users\AKSHATA\source\repos\GroceryTrackerSolution\GroceryTracker.Domain\bin\Debug\net10.0\GroceryTracker.Domain.dll
+C:\Users\AKSHATA\source\repos\GroceryTrackerSolution\GroceryTracker.Domain\bin\Debug\net10.0\GroceryTracker.Domain.pdb
+C:\Users\AKSHATA\source\repos\GroceryTrackerSolution\GroceryTracker.Domain\obj\Debug\net10.0\GroceryTracker.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AKSHATA\source\repos\GroceryTrackerSolution\GroceryTracker.Domain\obj\Debug\net10.0\GroceryTracker.Domain.AssemblyInfoInputs.cache
+C:\Users\AKSHATA\source\repos\GroceryTrackerSolution\GroceryTracker.Domain\obj\Debug\net10.0\GroceryTracker.Domain.AssemblyInfo.cs
+C:\Users\AKSHATA\source\repos\GroceryTrackerSolution\GroceryTracker.Domain\obj\Debug\net10.0\GroceryTracker.Domain.csproj.CoreCompileInputs.cache
+C:\Users\AKSHATA\source\repos\GroceryTrackerSolution\GroceryTracker.Domain\obj\Debug\net10.0\GroceryTracker.Domain.dll
+C:\Users\AKSHATA\source\repos\GroceryTrackerSolution\GroceryTracker.Domain\obj\Debug\net10.0\refint\GroceryTracker.Domain.dll
+C:\Users\AKSHATA\source\repos\GroceryTrackerSolution\GroceryTracker.Domain\obj\Debug\net10.0\GroceryTracker.Domain.pdb
+C:\Users\AKSHATA\source\repos\GroceryTrackerSolution\GroceryTracker.Domain\obj\Debug\net10.0\ref\GroceryTracker.Domain.dll

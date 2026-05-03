@@ -1,0 +1,22 @@
+# GET {{AuthenticationEgPractise_HostAddress}}/weatherforecast/
+# Accept: application/json
+# Accept: application/json
+# Authorization: Bearer {{token}}
+
+###
+
+### 1. Login to get the token
+# @name login
+@GroceryTrackerWebApI_HostAddress = http://localhost:5072
+
+GET {{GroceryTrackerWebApI_HostAddress}}/weatherforecast/
+Accept: application/json
+{
+  "username": "admin",
+  "password": "123"
+}
+
+###
+
+
+
